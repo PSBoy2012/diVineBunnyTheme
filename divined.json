@@ -1,0 +1,211 @@
+{
+    "name": "diVineCord",
+    "description": "diVine inspired Theme",
+    "version": "1",
+    "authors": [
+        {
+            "name": "PSBoy2012",
+            "id": "0"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#27C588"
+        ],
+        "HEADER_SECONDARY": [
+            "#27C588"
+        ],
+        "TEXT_NORMAL": [
+            "#27C588"
+        ],
+        "TEXT_SECONDARY": [
+            "#27C588"
+        ],
+        "TEXT_PRIMARY": [
+            "#27C588"
+        ],
+        "TEXT_MUTED": [
+            "#27C588"
+        ],
+        "INTERACTIVE_NORMAL": [
+            "#27C588"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#27C588"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#27C588"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#27C588"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#00150D"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#00150D"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#00150D"
+        ],
+        "REDESIGN_BUTTON_SECONDARY_BORDER": [
+            "#27C588"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#00150D"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#00150D"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#00150D"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#00150D"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#27C588"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#00150D"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#27C588"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#00150D"
+        ],
+        "BACKGROUND_MODIFIER_ACTIVE": [
+            "#00150D"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#00150D"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#00150D"
+        ],
+        "EMBED_BACKGROUND": [
+            "#00150D"
+        ],
+        "BACKGROUND_MENTIONED": [
+            "#27C588"
+        ],
+        "BG_SURFACE_OVERLAY_TMP": [
+            "#00150D"
+        ],
+        "BUTTON_OUTLINE_BRAND_BACKGROUND": [
+            "#27C588"
+        ],
+        "BUTTON_OUTLINE_BRAND_BOARDER": [
+            "#27C588"
+        ],
+        "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+            "#00150D"
+        ],
+        "REDESIGN_INPUT_CONTROL_SELECTED": [
+            "#27C588"
+        ],
+        "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+            "#00150D"
+        ],
+        "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+            "#00150D"
+        ],
+        "ANDROID_RIPPLE": [
+            "#27C588"
+        ],
+        "BG_BASE_PRIMARY": [
+            "#00150D"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#27C588"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "#00150D"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#27C588"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#27C588"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#27C588"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#27C588"
+        ],
+        "TEXT_LINK": [
+            "#27C588"
+        ],
+        "TEXT_DANGER": [
+            "#27C588"
+        ],
+        "KEYBOARD": [
+            "#27C588"
+        ],
+        "CHANNEL_ICON": [
+            "#27C588"
+        ],
+        "CHAT_BACKGROUND": [
+            "#00150D"
+        ],
+        "CARD_PRIMARY_BG": [
+            "#00150D"
+        ],
+        "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+            "#27C588"
+        ],
+        "USER_PROFILE_HEADER_OVERFLOW_BACKGROUND": [
+            "#00150D",
+            "#00150D",
+            "#00150D"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY_100": "#27C588",
+        "PRIMARY_200": "#27C588",
+        "PRIMARY_230": "#27C588",
+        "PRIMARY_300": "#27C588",
+        "PRIMARY_360": "#27C588",
+        "PRIMARY_400": "#27C588",
+        "PRIMARY_500": "#27C588",
+        "PRIMARY_560": "#00150D",
+        "PRIMARY_600": "#00150D",
+        "PRIMARY_630": "#00150D",
+        "PRIMARY_645": "#00150D",
+        "PRIMARY_660": "#00150D",
+        "PRIMARY_700": "#00150D",
+        "PRIMARY_800": "#00150D",
+        "BRAND_260": "#27C588",
+        "BRAND_360": "#27C588",
+        "BRAND_500": "#00150D",
+        "BRAND_560": "#00150D",
+        "YELLOW_300": "#27C588",
+        "GREEN_600": "#27C588",
+        "RED_400": "#27C588",
+        "WHITE_500": "#27C588",
+        "WHITE_630": "#27C588",
+        "GREEN_360": "#27C588",
+        "PLUM_1": "#27C588",
+        "PLUM_3": "#27C588",
+        "PLUM_6": "#27C588",
+        "PLUM_10": "#27C588",
+        "PLUM_11": "#00150D",
+        "PLUM_15": "#27C588",
+        "PLUM_16": "#27C588",
+        "PLUM_17": "#00150D",
+        "PLUM_18": "#00150D",
+        "PLUM_19": "#00150D",
+        "PLUM_20": "#00150D",
+        "PLUM_26": "#00150D",
+        "PLUM_22": "#00150D",
+        "PLUM_24": "#00150D"
+    },
+    "plus": {
+        "version": 0,
+        "mentionLineColor": "#27C588",
+        "iconpack": "materialtwotone"
+    },
+    "spec": 2
+}
